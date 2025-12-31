@@ -1,0 +1,28 @@
+{
+  "name": "asus",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+   "start": "cross-env DOTENV_FILE=.env.development node index.js", 
+   "build": "cross-env DOTENV_FILE=.env.production node index.js", 
+   "deploy": "cross-env DOTENV_FILE=.env.domain node index.js", 
+   "dev": "cross-env DOTENV_FILE=.env.development nodemon index.js",
+    "use": "cross-env DOTENV_FILE=.env.development node use.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.11"
+  }
+}
+
+
